@@ -1,0 +1,299 @@
+{
+  "target": "G3",
+  "excluded_features": [
+    "G1",
+    "G2"
+  ],
+  "numerical_features": [
+    "age",
+    "Medu",
+    "Fedu",
+    "traveltime",
+    "studytime",
+    "failures",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "categorical_features": [
+    "school",
+    "sex",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic"
+  ],
+  "all_features": [
+    "age",
+    "Medu",
+    "Fedu",
+    "traveltime",
+    "studytime",
+    "failures",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences",
+    "school",
+    "sex",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic"
+  ],
+  "feature_count": 30,
+  "features": {
+    "age": {
+      "type": "int",
+      "min": 15,
+      "max": 22,
+      "description": "Student age (15\u201322)"
+    },
+    "Medu": {
+      "type": "int",
+      "min": 0,
+      "max": 4,
+      "description": "Mother's education (0=none, 4=higher)"
+    },
+    "Fedu": {
+      "type": "int",
+      "min": 0,
+      "max": 4,
+      "description": "Father's education (0=none, 4=higher)"
+    },
+    "traveltime": {
+      "type": "int",
+      "min": 1,
+      "max": 4,
+      "description": "Home to school travel time (1=<15m, 4=>1h)"
+    },
+    "studytime": {
+      "type": "int",
+      "min": 1,
+      "max": 4,
+      "description": "Weekly study time (1=<2h, 4=>10h)"
+    },
+    "failures": {
+      "type": "int",
+      "min": 0,
+      "max": 4,
+      "description": "Number of past class failures (0\u20134)"
+    },
+    "famrel": {
+      "type": "int",
+      "min": 1,
+      "max": 5,
+      "description": "Family relationship quality (1\u20135)"
+    },
+    "freetime": {
+      "type": "int",
+      "min": 1,
+      "max": 5,
+      "description": "Free time after school (1\u20135)"
+    },
+    "goout": {
+      "type": "int",
+      "min": 1,
+      "max": 5,
+      "description": "Going out with friends (1\u20135)"
+    },
+    "Dalc": {
+      "type": "int",
+      "min": 1,
+      "max": 5,
+      "description": "Workday alcohol consumption (1\u20135)"
+    },
+    "Walc": {
+      "type": "int",
+      "min": 1,
+      "max": 5,
+      "description": "Weekend alcohol consumption (1\u20135)"
+    },
+    "health": {
+      "type": "int",
+      "min": 1,
+      "max": 5,
+      "description": "Current health status (1\u20135)"
+    },
+    "absences": {
+      "type": "int",
+      "min": 0,
+      "max": 93,
+      "description": "Number of school absences (0\u201393)"
+    },
+    "school": {
+      "type": "category",
+      "options": [
+        "GP",
+        "MS"
+      ],
+      "description": "Student's school"
+    },
+    "sex": {
+      "type": "category",
+      "options": [
+        "F",
+        "M"
+      ],
+      "description": "Student's gender code"
+    },
+    "address": {
+      "type": "category",
+      "options": [
+        "U",
+        "R"
+      ],
+      "description": "Home address type (Urban/Rural)"
+    },
+    "famsize": {
+      "type": "category",
+      "options": [
+        "LE3",
+        "GT3"
+      ],
+      "description": "Family size (<=3 or >3)"
+    },
+    "Pstatus": {
+      "type": "category",
+      "options": [
+        "T",
+        "A"
+      ],
+      "description": "Parent cohabitation status (Together/Apart)"
+    },
+    "Mjob": {
+      "type": "category",
+      "options": [
+        "at_home",
+        "health",
+        "other",
+        "services",
+        "teacher"
+      ],
+      "description": "Mother's job"
+    },
+    "Fjob": {
+      "type": "category",
+      "options": [
+        "at_home",
+        "health",
+        "other",
+        "services",
+        "teacher"
+      ],
+      "description": "Father's job"
+    },
+    "reason": {
+      "type": "category",
+      "options": [
+        "course",
+        "home",
+        "reputation",
+        "other"
+      ],
+      "description": "Reason to choose school"
+    },
+    "guardian": {
+      "type": "category",
+      "options": [
+        "mother",
+        "father",
+        "other"
+      ],
+      "description": "Student's guardian"
+    },
+    "schoolsup": {
+      "type": "category",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "description": "Extra educational support"
+    },
+    "famsup": {
+      "type": "category",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "description": "Family educational support"
+    },
+    "paid": {
+      "type": "category",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "description": "Extra paid Math classes"
+    },
+    "activities": {
+      "type": "category",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "description": "Extra-curricular activities"
+    },
+    "nursery": {
+      "type": "category",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "description": "Attended nursery school"
+    },
+    "higher": {
+      "type": "category",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "description": "Wants higher education"
+    },
+    "internet": {
+      "type": "category",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "description": "Home internet access"
+    },
+    "romantic": {
+      "type": "category",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "description": "In a romantic relationship"
+    }
+  }
+}
