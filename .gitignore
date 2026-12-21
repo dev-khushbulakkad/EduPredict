@@ -21,9 +21,10 @@ frontend/.vite/
 coverage/
 
 # Raw & large data / temporary artifacts
-ml/data/raw/*.csv
-ml/data/raw/*.zip
-ml/data/processed/*.csv
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+ml/data/processed/*
+!ml/data/processed/.gitkeep
 
 # OS & Editor
 .DS_Store
