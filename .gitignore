@@ -29,6 +29,7 @@ ml/data/processed/*
 # OS & Editor
 .DS_Store
 *.log
+backend/*.db
 
 # Local project planning & prompt docs (never push to GitHub)
 /doc.md
