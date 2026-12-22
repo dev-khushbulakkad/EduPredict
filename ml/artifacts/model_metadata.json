@@ -1,0 +1,282 @@
+{
+  "model_name": "EduPredict Student Performance Regressor",
+  "model_version": "1.0.0",
+  "algorithm": "GradientBoostingRegressor",
+  "best_params": {
+    "learning_rate": 0.03,
+    "max_depth": 2,
+    "min_samples_leaf": 5,
+    "n_estimators": 150
+  },
+  "target": "G3",
+  "excluded_features": [
+    "G1",
+    "G2"
+  ],
+  "features": [
+    "age",
+    "Medu",
+    "Fedu",
+    "traveltime",
+    "studytime",
+    "failures",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences",
+    "school",
+    "sex",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic"
+  ],
+  "numerical_features": [
+    "age",
+    "Medu",
+    "Fedu",
+    "traveltime",
+    "studytime",
+    "failures",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "categorical_features": [
+    "school",
+    "sex",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic"
+  ],
+  "dataset": {
+    "source": "UCI Student Performance (student-mat.csv)",
+    "total_rows": 395,
+    "train_rows": 316,
+    "test_rows": 79,
+    "random_state": 42
+  },
+  "model_selection_cv_metrics": {
+    "cv_mae_mean": 3.0259,
+    "cv_mae_std": 0.381,
+    "cv_mse_mean": 15.5315,
+    "cv_rmse_mean": 3.9264,
+    "cv_rmse_std": 0.3387,
+    "cv_r2_mean": 0.2168,
+    "cv_r2_std": 0.1134
+  },
+  "cv_metrics": {
+    "cv_mae_mean": 3.0259,
+    "cv_mae_std": 0.381,
+    "cv_mse_mean": 15.5315,
+    "cv_rmse_mean": 3.9264,
+    "cv_rmse_std": 0.3387,
+    "cv_r2_mean": 0.2168,
+    "cv_r2_std": 0.1134
+  },
+  "train_metrics": {
+    "mae": 2.5364,
+    "mse": 11.1608,
+    "rmse": 3.3408,
+    "r2": 0.4686
+  },
+  "test_metrics": {
+    "mae": 3.3199,
+    "mse": 16.4484,
+    "rmse": 4.0557,
+    "r2": 0.1978
+  },
+  "prediction_range_strategy": {
+    "bounds": [
+      0.0,
+      20.0
+    ],
+    "rationale": "G3 is defined on a 0-20 scale; clipping guarantees valid grade bounds for downstream API/UI consumers even on out-of-distribution inputs.",
+    "train_clipped_count": 0,
+    "test_clipped_count": 0,
+    "raw_train_range": [
+      1.761,
+      15.0339
+    ],
+    "raw_test_range": [
+      5.0865,
+      14.5826
+    ],
+    "raw_train_metrics": {
+      "mae": 2.5364,
+      "mse": 11.1608,
+      "rmse": 3.3408,
+      "r2": 0.4686
+    },
+    "clipped_train_metrics": {
+      "mae": 2.5364,
+      "mse": 11.1608,
+      "rmse": 3.3408,
+      "r2": 0.4686
+    },
+    "raw_test_metrics": {
+      "mae": 3.3199,
+      "mse": 16.4484,
+      "rmse": 4.0557,
+      "r2": 0.1978
+    },
+    "clipped_test_metrics": {
+      "mae": 3.3199,
+      "mse": 16.4484,
+      "rmse": 4.0557,
+      "r2": 0.1978
+    },
+    "train_metrics_unchanged": true,
+    "test_metrics_unchanged": true
+  },
+  "baseline_test_metrics": {
+    "mae": 3.6459,
+    "mse": 20.7041,
+    "rmse": 4.5502,
+    "r2": -0.0097
+  },
+  "cv_comparison": [
+    {
+      "algorithm": "RandomForestRegressor",
+      "cv_mae_mean": 2.9626,
+      "cv_mae_std": 0.3095,
+      "cv_mse_mean": 15.8024,
+      "cv_rmse_mean": 3.9628,
+      "cv_rmse_std": 0.3139,
+      "cv_r2_mean": 0.1989,
+      "cv_r2_std": 0.1372
+    },
+    {
+      "algorithm": "GradientBoostingRegressor",
+      "cv_mae_mean": 3.1652,
+      "cv_mae_std": 0.256,
+      "cv_mse_mean": 16.3635,
+      "cv_rmse_mean": 4.0397,
+      "cv_rmse_std": 0.2103,
+      "cv_r2_mean": 0.1596,
+      "cv_r2_std": 0.1653
+    },
+    {
+      "algorithm": "DummyRegressor",
+      "cv_mae_mean": 3.4029,
+      "cv_mae_std": 0.6293,
+      "cv_mse_mean": 21.2269,
+      "cv_rmse_mean": 4.5635,
+      "cv_rmse_std": 0.6338,
+      "cv_r2_mean": -0.035,
+      "cv_r2_std": 0.0471
+    },
+    {
+      "algorithm": "LinearRegression",
+      "cv_mae_mean": 3.5227,
+      "cv_mae_std": 0.3819,
+      "cv_mse_mean": 21.3317,
+      "cv_rmse_mean": 4.607,
+      "cv_rmse_std": 0.3271,
+      "cv_r2_mean": -0.0924,
+      "cv_r2_std": 0.2233
+    },
+    {
+      "algorithm": "DecisionTreeRegressor",
+      "cv_mae_mean": 4.1016,
+      "cv_mae_std": 0.3703,
+      "cv_mse_mean": 30.8485,
+      "cv_rmse_mean": 5.5275,
+      "cv_rmse_std": 0.5434,
+      "cv_r2_mean": -0.5696,
+      "cv_r2_std": 0.3345
+    }
+  ],
+  "tuned_comparison": [
+    {
+      "algorithm": "GradientBoostingRegressor",
+      "best_params": {
+        "learning_rate": 0.03,
+        "max_depth": 2,
+        "min_samples_leaf": 5,
+        "n_estimators": 150
+      },
+      "model_selection_cv_metrics": {
+        "cv_mae_mean": 3.0259,
+        "cv_mae_std": 0.381,
+        "cv_mse_mean": 15.5315,
+        "cv_rmse_mean": 3.9264,
+        "cv_rmse_std": 0.3387,
+        "cv_r2_mean": 0.2168,
+        "cv_r2_std": 0.1134
+      }
+    },
+    {
+      "algorithm": "RandomForestRegressor",
+      "best_params": {
+        "max_depth": 4,
+        "min_samples_leaf": 10,
+        "n_estimators": 200
+      },
+      "model_selection_cv_metrics": {
+        "cv_mae_mean": 2.9956,
+        "cv_mae_std": 0.3524,
+        "cv_mse_mean": 15.633,
+        "cv_rmse_mean": 3.9404,
+        "cv_rmse_std": 0.3261,
+        "cv_r2_mean": 0.2106,
+        "cv_r2_std": 0.1165
+      }
+    },
+    {
+      "algorithm": "DecisionTreeRegressor",
+      "best_params": {
+        "max_depth": 4,
+        "min_samples_leaf": 15
+      },
+      "model_selection_cv_metrics": {
+        "cv_mae_mean": 3.0203,
+        "cv_mae_std": 0.2317,
+        "cv_mse_mean": 15.9942,
+        "cv_rmse_mean": 3.994,
+        "cv_rmse_std": 0.205,
+        "cv_r2_mean": 0.1778,
+        "cv_r2_std": 0.1651
+      }
+    }
+  ],
+  "residual_summary": {
+    "plot_path": "ml/artifacts/evaluation_plots/actual_vs_predicted_and_residuals.png",
+    "residual_mean": -0.0231,
+    "residual_std": 4.0556,
+    "residual_min": -10.235,
+    "residual_max": 7.6659
+  },
+  "artifact_path": "ml/artifacts/student_performance_pipeline.pkl",
+  "trained_at": "2026-12-22T03:48:34.973790+00:00"
+}
